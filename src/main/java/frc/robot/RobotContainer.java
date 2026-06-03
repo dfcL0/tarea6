@@ -25,8 +25,6 @@ public class RobotContainer implements IRobotContainer{
     this.operator = ControlsBuilder.buildOperator();
     this.conveyor = Manifest.buildConveyor();
 
-    operator.().onTrue(conveyor.feedingCommand(false));
-
   }
 
   @Override
